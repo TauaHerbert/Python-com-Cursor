@@ -1,0 +1,10 @@
+# Dados de runtime (criado automaticamente)
+tarefas.json
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+venv/
+.venv/
+.env
