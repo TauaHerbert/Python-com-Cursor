@@ -1,34 +1,21 @@
-# Gerenciador de Tarefas — Flask
+# Python com Cursor
 
-Aplicação web para gerenciar tarefas: adicionar, completar, desfazer, editar e excluir. Os dados são salvos em JSON e persistem entre reinicializações.
+Repositório com projetos Python desenvolvidos no Cursor.
 
-## Visão Geral
+## Projetos
 
-Sistema simples de lista de tarefas em Flask. As tarefas ficam em memória durante a execução e são gravadas em `tarefas.json` sempre que há alteração. Na inicialização, o app carrega os dados desse arquivo.
+| Pasta | Descrição |
+|-------|-----------|
+| [aplicacao-web-flask](aplicacao-web-flask/) | Gerenciador de tarefas web com Flask, CRUD completo e persistência em JSON |
 
-## Tecnologias
+## Como adicionar um novo projeto
 
-- **Python** — Linguagem
-- **Flask** — Framework web
-- **Jinja2** — Templates HTML (incluído no Flask)
-- **JSON** — Armazenamento dos dados
-
-## Estrutura
-
-```
-Aplicação Web com Flask/
-├── app.py          # Rotas e lógica
-├── modelos/        # Templates HTML
-│   ├── index.html  # Lista e formulário de adicionar
-│   └── editar.html # Formulário de edição
-├── tarefas.json    # Dados (criado automaticamente)
-└── README.md
-```
-
-## Executar
-
-```bash
-python app.py
-```
-
-Acesse: **http://127.0.0.1:5000**
+1. Crie uma pasta com o nome do projeto (ex: `meu-projeto/`).
+2. Coloque os arquivos do projeto dentro dela.
+3. Adicione um `README.md` na pasta explicando o projeto.
+4. Faça commit e push:
+   ```bash
+   git add meu-projeto/
+   git commit -m "Adiciona projeto: Meu Projeto"
+   git push
+   ```
