@@ -16,7 +16,7 @@ Sistema simples de lista de tarefas em Flask. As tarefas ficam em memória duran
 ## Estrutura
 
 ```
-Aplicação Web com Flask/
+aplicacao-web-flask/
 ├── app.py          # Rotas e lógica
 ├── modelos/        # Templates HTML
 │   ├── index.html  # Lista e formulário de adicionar
@@ -28,6 +28,8 @@ Aplicação Web com Flask/
 ## Executar
 
 ```bash
+# A partir da raiz do repositório:
+cd aplicacao-web-flask
 python app.py
 ```
 
